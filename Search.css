@@ -1,0 +1,11 @@
+.button{
+    width: 20rem;
+    margin: 0.4rem;
+}
+
+
+.button:hover{
+   color: black !important;
+   background-color: antiquewhite !important;
+   transition: all 0.5s ease !important;
+}
