@@ -1,0 +1,37 @@
+.button{
+    width: 20rem;
+    margin: 0.4rem;
+    margin-bottom: 3%;
+    
+}
+
+
+.button:hover{
+   color: black !important;
+   background-color: antiquewhite !important;
+   transition: all 0.5s ease !important;
+}
+
+.textBox{
+     position:relative; 
+    bottom: 0.5rem;
+    left: 0.7vh; 
+    border-radius: 1rem;
+    text-align: center;
+    height: 5rem;
+    width: 26rem;
+    background-color: antiquewhite;
+    color: red;
+}
+
+.textBox #TN{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2rem;
+
+}
+
+.textBox:hover{
+    background-color: rgb(255, 0, 93);
+    color: rgb(15, 243, 30);
+    transition: all 0.7s ease;
+}

@@ -1,0 +1,77 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.name {
+      padding: 2px;
+      font-size: 20px;
+      
+      color: antiquewhite;
+}
+.name #cityName{
+      padding: 0.5rem;
+      font-size: 23px;
+      color:
+      antiquewhite;
+}
+
+.button{
+  align-items: center;
+}
+
+.button #btn{
+  padding: 15px;
+  font-size: 20px;
+  margin: 15px;
+  width: 15em;
+}
+
+
+.temp{
+   text-align: left;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-style: oblique;
+   font-size: 1.5rem;
+   margin: 10px;
+}
+
+.temp #btn{
+  margin: 0.1rem;
+  width: 15rem;
+}
+
+.temp #btn:hover{
+  color: brown;
+  background-color: bisque;
+  transition: 0.7s ease;
+  
+}
+.temp #far{
+    margin: 10px;
+
+}
+
+.temp #cel{
+  margin: 10px;
+}
+.temp #kel{
+  margin: 10px;
+}
+
+.textBox{
+  padding: 2rem solid;
+  border-radius: 10;
+  text-align: center;
+  height: 5rem;
+  width: 20rem;
+  background-color: antiquewhite;
+  color: red;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.app_area{
+  background-color: rgb(71, 1, 1);
+}
